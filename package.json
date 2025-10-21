@@ -1,0 +1,13 @@
+{
+  "name": "desktop-tetris-puzzle",
+  "version": "1.0.0",
+  "description": "Desktop Tetris game with puzzle mode",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": ["tetris", "puzzle", "desktop", "game"],
+  "author": "SD Code",
+  "license": "MIT"
+}
